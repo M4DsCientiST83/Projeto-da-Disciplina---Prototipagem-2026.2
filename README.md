@@ -3,9 +3,9 @@
 Protótipo desenvolvido para a disciplina de Prototipagem (2026.2). O VoltCare é um carregador microcontrolado para a bateria recarregável LEGO EV3 45501 (Li-ion 2S, 7,4 V, 2050 mAh), com monitoramento contínuo de tensão, corrente e temperatura e proteções de segurança implementadas em firmware.
 
 <p align="center">
-  <img src="docs/imagens/ev3-robo.png" alt="Robô LEGO Mindstorms EV3" height="320">
+  <img src="/imagens/ev3-robo.png" alt="Robô LEGO Mindstorms EV3" height="320">
   &nbsp;&nbsp;
-  <img src="docs/imagens/ev3-cobra.png" alt="Modelo LEGO Mindstorms EV3 em formato de cobra" height="320">
+  <img src="/imagens/ev3-cobra.png" alt="Modelo LEGO Mindstorms EV3 em formato de cobra" height="320">
 </p>
 <p align="center"><sub>Modelos construídos com o LEGO Mindstorms EV3, plataforma cuja bateria é alvo deste carregador.</sub></p>
 
