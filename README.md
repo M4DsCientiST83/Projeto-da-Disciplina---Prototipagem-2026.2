@@ -41,7 +41,8 @@ Mapeamento de pinos:
 | `BUZZ_EN` | PB8 | Aciona o buzzer |
 | I2C1 | — | Barramento compartilhado entre INA219 e OLED |
 
-O esquemático completo está em [`hardware/Esquematico.pdf`](hardware/Esquematico.pdf).
+O esquemático da alimentação está em [`hardware/EsquematicoAlimentacao.pdf`](hardware/EsquematicoAlimentacao.pdf).
+O esquemático do controlador, sensores e atuadores está em [`hardware/EsquematicoControlador.pdf`](hardware/EsquematicoControlador.pdf).
 
 ## Perfil de carga (LEGO EV3 45501)
 
