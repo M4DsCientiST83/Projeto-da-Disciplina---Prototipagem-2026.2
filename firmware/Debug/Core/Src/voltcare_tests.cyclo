@@ -1,0 +1,9 @@
+../Core/Src/voltcare_tests.c:29:13:Mock_ReadSensors	4
+../Core/Src/voltcare_tests.c:35:13:Mock_ReadPackPresent	1
+../Core/Src/voltcare_tests.c:36:13:Mock_ReadFastMode	1
+../Core/Src/voltcare_tests.c:38:13:Mock_SetChargeOutput	2
+../Core/Src/voltcare_tests.c:43:13:Mock_SetBuzzer	1
+../Core/Src/voltcare_tests.c:47:13:Mock_ResetAll	1
+../Core/Src/voltcare_tests.c:66:13:PrintTestResult	2
+../Core/Src/voltcare_tests.c:74:6:VoltCare_RunUnitTests	27
+../Core/Src/voltcare_tests.c:176:6:VoltCare_RunIntegrationTests	27

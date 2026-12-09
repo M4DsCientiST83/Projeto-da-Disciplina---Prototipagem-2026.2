@@ -1,0 +1,6 @@
+../Core/Src/voltcare_fsm.c:9:14:EstimateInitialSoC	24	static
+../Core/Src/voltcare_fsm.c:16:6:VoltCare_Init	16	static
+../Core/Src/voltcare_fsm.c:27:6:VoltCare_UpdateSafetyAndFSM	24	static
+../Core/Src/voltcare_fsm.c:129:13:VoltCare_GetStateString	16	static
+../Core/Src/voltcare_fsm.c:139:13:VoltCare_GetFaultString	16	static
+../Core/Src/voltcare_fsm.c:153:23:VoltCare_GetHAL	4	static

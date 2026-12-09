@@ -1,0 +1,7 @@
+../Core/Src/ina219.c:4:13:INA219_WriteRegister	40	static
+../Core/Src/ina219.c:12:13:INA219_ReadRegister	40	static
+../Core/Src/ina219.c:24:6:INA219_Init	16	static
+../Core/Src/ina219.c:39:6:INA219_ReadBusVoltage	32	static
+../Core/Src/ina219.c:57:6:INA219_ReadCurrent	32	static
+../Core/Src/ina219.c:71:6:INA219_DecodeBusVoltage	16	static
+../Core/Src/ina219.c:77:7:INA219_DecodeCurrent	16	static
