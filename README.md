@@ -40,26 +40,34 @@ Mapeamento de pinos:
 | `FAST_EN` | PB1 | Habilita a corrente de carga rápida |
 | `BUZZ_EN` | PB8 | Aciona o buzzer |
 | I2C1 | — | Barramento compartilhado entre INA219 e OLED |
-| USART1 | — | Log serial, 115200 bps, 8N1 |
 
 O esquemático completo está em [`hardware/Esquematico.pdf`](hardware/Esquematico.pdf).
 
 ## Perfil de carga (LEGO EV3 45501)
 
+O carregador oferece dois modos, selecionados pelo pino MODE_N (PA3). Os limites de segurança são os mesmos nos dois modos; só a corrente de carga muda.
+
+| Parâmetro | Modo moderado | Modo rápido |
+|---|---|---|
+| Corrente de carga | 0,60 A (≈ 0,3 C) | 1,20 A (≈ 0,6 C) |
+| Tempo estimado de carga completa* | ≈ 3,5 h | ≈ 1,8 h |
+| Tensão máxima (CV) | 8,40 V | 8,40 V |
+| Corrente de término | 0,11 A | 0,11 A |
+| Tempo máximo de carga | 4 h | 4 h |
+
+<sub>*Estimativa a partir de uma bateria descarregada, considerando a capacidade nominal e a corrente de carga, com margem para a fase final. O tempo real depende do estado inicial da bateria.</sub>
+
+Parâmetros comuns aos dois modos:
+
 | Parâmetro | Valor |
 |---|---|
 | Capacidade nominal | 2,05 Ah |
 | Tensão nominal | 7,40 V |
-| Tensão máxima (CV) | 8,40 V |
 | Corte por sobretensão | 8,50 V |
 | Tensão mínima (falha) | 5,00 V |
-| Corrente de carga (moderado / rápido) | 0,60 A / 1,20 A |
-| Corrente de término | 0,11 A |
 | Faixa de temperatura permitida | 5 °C a 45 °C |
-| Tempo máximo de carga | 4 h |
 
-Os parâmetros são definidos em [`firmware/Core/Inc/battery_profiles.h`](firmware/Core/Inc/battery_profiles.h), o que permite adicionar outros perfis de bateria.
-
+Os parâmetros são definidos em [firmware/Core/Inc/battery_profiles.h](firmware/Core/Inc/battery_profiles.h), o que permite adicionar outros perfis de bateria.
 ## Firmware
 
 Desenvolvido no STM32CubeIDE com HAL e FreeRTOS (CMSIS-RTOS v2). O sistema é dividido em três tarefas, com acesso ao barramento I²C e aos dados de telemetria protegido por mutex:
