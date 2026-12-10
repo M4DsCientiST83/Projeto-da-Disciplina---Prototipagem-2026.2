@@ -40,7 +40,8 @@ Mapeamento de pinos:
 | I2C1 | — | Barramento compartilhado entre INA219 e OLED |
 | USART1 | — | Log serial, 115200 bps, 8N1 |
 
-O esquemático completo está em [`hardware/Esquematico.pdf`](hardware/Esquematico.pdf).
+O esquemático da alimentação está em [`hardware/EsquematicoAlimentacao.pdf`](hardware/EsquematicoAlimentacao.pdf).
+O esquemático do controlador, sensores e atuadores está em [`hardware/EsquematicoControlador.pdf`](hardware/EsquematicoControlador.pdf).
 
 ### Gabinete
 
