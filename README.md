@@ -2,10 +2,14 @@
 
 Protótipo desenvolvido para a disciplina de Prototipagem (2026.2). O VoltCare é um carregador microcontrolado para a bateria recarregável LEGO EV3 45501 (Li-ion 2S, 7,4 V, 2050 mAh), com monitoramento contínuo de tensão, corrente e temperatura e proteções de segurança implementadas em firmware.
 
+
 <p align="center">
-  <img src="images/gabinete-render.png" alt="Modelo 3D do gabinete da torre de carregamento" width="480">
+  <img src="images/ev3-robo.png" alt="Robô LEGO Mindstorms EV3" height="220">
+  &nbsp;
+  <img src="images/ev3-cobra.png" alt="Modelo LEGO Mindstorms EV3 em formato de cobra" height="220">
 </p>
-<p align="center"><sub>Modelo 3D do gabinete da torre de carregamento.</sub></p>
+
+
 
 ## Funcionalidades
 
@@ -48,25 +52,9 @@ O esquemático do controlador, sensores e atuadores está em [`hardware/Esquemat
 O gabinete é composto por um corpo único com aberturas frontais para o display e para a bateria, fechado por uma tampa traseira parafusada.
 
 <p align="center">
-  <img src="images/gabinete-explodida.png" alt="Vista explodida do gabinete" width="420">
-  &nbsp;
-  <img src="images/gabinete-frontal.png" alt="Vista frontal do gabinete" width="380">
+  <img src="images/gabinete-render.png" alt="Modelo 3D do gabinete da torre de carregamento" width="480">
 </p>
-
-| Item (vista explodida) | Descrição |
-|---|---|
-| 1 | Corpo do gabinete |
-| 2 | Tampa traseira |
-| 3 | Parafusos de fixação da tampa |
-| 4 | Compartimento da bateria |
-| 5 | Abertura do display OLED |
-| 6 | Furo para o buzzer |
-
-| Item (vista frontal) | Descrição |
-|---|---|
-| 1 | Furos de fixação do display |
-| 2 | Passagem do conector de carga |
-| 3 | Contato de detecção da bateria (`PACK_ID`) |
+<p align="center"><sub>Modelo 3D do gabinete da torre de carregamento.</sub></p>
 
 ## Perfil de carga (LEGO EV3 45501)
 
@@ -157,13 +145,6 @@ O firmware inclui testes unitários dos módulos com hardware simulado e testes 
 - [Diagrama conceitual](docs/diagramas/Diagrama_Conceitual.pdf)
 
 ## Observações
-
-<p align="center">
-  <img src="images/ev3-robo.png" alt="Robô LEGO Mindstorms EV3" height="220">
-  &nbsp;
-  <img src="images/ev3-cobra.png" alt="Modelo LEGO Mindstorms EV3 em formato de cobra" height="220">
-</p>
-<p align="center"><sub>Modelos construídos com o LEGO Mindstorms EV3, plataforma cuja bateria é alvo deste carregador.</sub></p>
 
 Este é um protótipo acadêmico. Baterias de íon-lítio podem apresentar risco de aquecimento e incêndio quando carregadas de forma inadequada; o uso deve ocorrer sob supervisão.
 
